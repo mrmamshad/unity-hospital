@@ -77,3 +77,9 @@ npm run build
 npm start
 ```
 Open **[http://localhost:3000](http://localhost:3000)** in your browser.
+
+---
+
+## Author
+
+Built by [Mamshad (Margubur Rahman)](https://mamshad.me), a full-stack developer in Dhaka, Bangladesh. More work: [mamshad.me](https://mamshad.me) · [LinkedIn](https://www.linkedin.com/in/mrmamshad) · [DEV](https://dev.to/mrmamshad)
